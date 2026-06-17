@@ -1,0 +1,40 @@
+# ============================================================================
+# Linux Kernel Module Build Artifacts
+# ============================================================================
+
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+
+# Kernel build system files
+modules.order
+Module.symvers
+
+# Temporary build files
+*.cmd
+*.tmp
+*.d
+
+# Editor files
+*~
+*.swp
+*.swo
+
+# ============================================================================
+# Project-specific files
+# ============================================================================
+
+# Notes / theory files
+theory
+upgrade
+cac
+
+# Images
+*.png
+
+# Optional documentation exports
+*.pdf
+*.jpg
+*.jpeg
